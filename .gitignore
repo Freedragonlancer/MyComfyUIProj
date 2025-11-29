@@ -59,7 +59,6 @@ locales/
 *.pak
 *.dll
 *.exe
-!ComfyUI.exe
 *.bin
 *.dat
 LICENSE.electron.txt
