@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebSearch",
+      "Bash(pip install:*)",
+      "Bash(huggingface-cli download:*)",
+      "Bash(hf download:*)",
+      "Bash(move:*)",
+      "Bash(pkill:*)",
+      "Bash(killall:*)",
+      "Bash(.venvScriptspython.exe --version)",
+      "Bash(.venv/Scripts/python.exe:*)",
+      "Bash(.venv/Scripts/pip.exe list:*)",
+      "Bash(\"N:\\AI Software\\ComfyUI\\.venv\\Scripts\\python.exe\":*)",
+      "Bash(\"N:\\AI Software\\ComfyUI\\.venv\\Scripts\\python.exe\" -m pip install:*)",
+      "Bash(\"N:\\AI Software\\ComfyUI\\.venv\\Scripts\\python.exe\" -m pip show sageattention)",
+      "Bash(\"N:\\AI Software\\ComfyUI\\.venv\\Scripts\\python.exe\" -c \"import sageattention; print(''SageAttention version:'', sageattention.__version__)\")",
+      "Bash(\"N:\\AI Software\\ComfyUI\\.venv\\Scripts\\python.exe\" -m pip install triton-windows)",
+      "Bash(\"N:\\AI Software\\ComfyUI\\.venv\\Scripts\\python.exe\" -c \"import sageattention; print(''✓ SageAttention version:'', sageattention.__version__)\")",
+      "Bash(dir:*)",
+      "Bash(echo:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
